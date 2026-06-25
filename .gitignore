@@ -1,0 +1,15 @@
+# Python and environments
+.venv/
+__pycache__/
+*.pyc
+
+# Source repo we don't need to push
+music21/
+
+# Generated docs and embeddings
+reference/REFERENCE.md
+assets/
+music21.skill
+
+# System files
+.DS_Store

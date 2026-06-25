@@ -1,0 +1,15 @@
+# Python and environments
+.venv
+__pycache__
+*.pyc
+
+# Source repo / build scripts we don't need in the final package
+music21
+build_reference.py
+
+# Git
+.git
+.gitignore
+
+# System files
+.DS_Store
